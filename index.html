@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN-PAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-image: url("https://images.unsplash.com/photo-1497989462347-f3fdb55caa59?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8NHwxMzc2Mjd8fGVufDB8fHx8fA%3D%3D/*");
+            background-position: top center;
+        }
+
+        .box {
+            width: 40%;
+            height: 400px;
+            border: 1px solid white;
+            border-radius: 8px;
+            margin: auto;
+            margin-top: 150px;
+            text-align: center;
+            background-color: white;
+            filter: opacity(15%);
+            box-shadow: 5px 5px 15px 5px black;
+        }
+
+        h1 {
+            position: relative;
+            bottom: 400px;
+            left: 700px;
+            font-family: 'inter', sans-serif;
+            color: whitesmoke;
+        }
+
+        input {
+            opacity: 0.15;
+            /* 50% transparency */
+            border-radius: 7px;
+            border: 1px solid white;
+            width: 300px;
+            text-align: center;
+            box-shadow: 5px 5px 15px 5px black;
+        }
+
+        label {
+            font-family: 'inter', sans-serif;
+            color: whitesmoke;
+            font-size: large;
+        }
+
+        .name {
+            position: relative;
+            bottom: 370px;
+            left: 550px;
+            font-weight: bolder;
+        }
+
+        ::placeholder {
+            font-family: 'inter', sans-serif;
+            color: black;
+            font-weight: 500;
+        }
+
+        .password {
+            position: relative;
+            bottom: 300px;
+            left: 550px;
+            font-weight: bolder;
+        }
+
+        a {
+            position: relative;
+            bottom: 290px;
+            left: 870px;
+            font-size: x-small;
+        }
+
+        a:link {
+            color: black;
+        }
+
+        a:visited {
+            color: black;
+        }
+
+        button {
+            width: 100px;
+            height: 30px;
+            border: 1px solid white;
+            border-radius: 8px;
+            background-color: skyblue;
+            opacity: 0.7;
+            position: relative;
+            bottom: 220px;
+            left: 630px;
+            box-shadow: 1px 1px 15px 5px skyblue;
+
+        }
+
+        @media only screen and (max-width: 455px) {
+
+            .box {
+                width: 500px;
+                height: 800px;
+                border: 1px solid white;
+                border-radius: 40px;
+                margin-left: 130px;
+                margin-top: 300px;
+                text-align: center;
+                background-color: white;
+                filter: opacity(15%);
+                box-shadow: 5px 5px 15px 5px black;
+            }
+
+            h1 {
+                position: relative;
+                bottom: 800px;
+                left: 290px;
+                font-family: 'inter', sans-serif;
+                color: whitesmoke;
+                font-size: 60px;
+            }
+
+            input {
+                opacity: 0.15;
+                /* 50% transparency */
+                border-radius: 7px;
+                border: 1px solid white;
+                width: 300px;
+                height: 50px;
+                text-align: center;
+                box-shadow: 5px 5px 15px 5px black;
+            }
+
+            label {
+                font-family: 'inter', sans-serif;
+                color: whitesmoke;
+                font-size: x-large;
+            }
+
+            .name {
+                position: relative;
+                bottom: 700px;
+                left: 200px;
+                font-weight: bolder;
+            }
+
+            ::placeholder {
+                font-family: 'inter', sans-serif;
+                color: black;
+                font-weight: 500;
+            }
+
+            .password {
+                position: relative;
+                bottom: 600px;
+                left: 200px;
+                font-weight: bolder;
+            }
+
+            a {
+                position: relative;
+                bottom: 600px;
+                left: 430px;
+                font-size: x-small;
+            }
+
+            a:link {
+                color: black;
+            }
+
+            a:visited {
+                color: black;
+            }
+
+            button {
+                width: 200px;
+                height: 50px;
+                border: 1px solid white;
+                border-radius: 20px;
+                background-color: skyblue;
+                opacity: 0.7;
+                position: relative;
+                bottom: 500px;
+                left: 200px;
+                box-shadow: 1px 1px 15px 5px skyblue;
+
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+    </div>
+    <h1>
+        LOGIN
+    </h1>
+    <div class="name"><label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter your username">
+    </div>
+    <div class="password">
+        <label for="pass">Password:</label>
+        <input type="text" id="pass" placeholder="Enter your password">
+    </div>
+    <a href="">Forgot password?</a>
+    <button>LOGIN</button>
+</body>
+
+</html>
